@@ -1,0 +1,12 @@
+{
+  "name": "js-utility-toolkit",
+  "version": "2.0.0",
+  "description": "A powerful JavaScript CLI utility toolkit",
+  "bin": {
+    "jut": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "license": "MIT"
+}
