@@ -1,7 +1,7 @@
 {
   "name": "js-utility-toolkit",
   "version": "2.0.0",
-  "description": "A powerful JavaScript CLI utility toolkit",
+  "description": "A JavaScript CLI utility toolkit made for a school-project",
   "bin": {
     "jut": "./bin/cli.js"
   },
@@ -10,3 +10,4 @@
   },
   "license": "MIT"
 }
+
